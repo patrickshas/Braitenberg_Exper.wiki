@@ -1,0 +1,1 @@
+Welcome to the supplementary page information for the paper "Valentino Braitenberg’s Table: Downhill Innovation of Vehicles via Darwinian Evolution" published at the ALife 2021 conference. This page will provide all the additional and supplementary graphs, experimental methods etc. that provide a better understanding of the experiments we conducted.
