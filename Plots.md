@@ -1,0 +1,2 @@
+![](https://github.com/patrickshas/Braitenberg_Exper/blob/master/plots/average_0lights_30runs.png)
+![](https://github.com/patrickshas/Braitenberg_Exper/blob/master/plots/average_1light_center_30runs.png)
